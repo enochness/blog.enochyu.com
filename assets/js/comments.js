@@ -1,3 +1,5 @@
+// Adapted from nanumlearn.org; originally generated with Claude (Anthropic).
+
 (() => {
   const root = document.getElementById('comments');
   if (!root) return;

@@ -1,3 +1,5 @@
+// Adapted from nanumlearn.org; originally generated with Claude (Anthropic).
+
 const UNAVAILABLE = 'Comments are unavailable right now.';
 
 export class Failure extends Error {

@@ -1,3 +1,5 @@
+// Adapted from nanumlearn.org; originally generated with Claude (Anthropic).
+
 export const GITHUB = {
   owner: 'enochness',
   repo: 'blog.enochyu.com',

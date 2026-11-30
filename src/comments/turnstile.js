@@ -1,3 +1,5 @@
+// Adapted from nanumlearn.org; originally generated with Claude (Anthropic).
+
 import { LIMITS } from './config.js';
 import { Failure } from './failure.js';
 

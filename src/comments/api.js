@@ -1,3 +1,5 @@
+// Adapted from nanumlearn.org; originally generated with Claude (Anthropic).
+
 import { LIMITS, SITES } from './config.js';
 import { encodeBody, normalizedText, parseName, parseText } from './content.js';
 import { Failure } from './failure.js';

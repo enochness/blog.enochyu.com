@@ -1,3 +1,5 @@
+// Adapted from nanumlearn.org; originally generated with Claude (Anthropic).
+
 import { GITHUB, LEADERSHIP, LIMITS } from './config.js';
 import { decodeBody } from './content.js';
 import { Failure } from './failure.js';
