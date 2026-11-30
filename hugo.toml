@@ -1,0 +1,42 @@
+baseURL = 'https://blog.enochyu.com'
+locale = 'en-us'
+title = "Enoch Yu's Blog"
+
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Enoch Yu"
+  favicon = "/favicon/favicon.ico"
+
+[params.social]
+  website = "https://enochyu.com/"
+  youtube = "https://www.youtube.com/@enochness"
+  github = "https://github.com/enochness"
+
+[params.comments]
+  api = "https://blog.enochyu.com/api/comments"
+  site = "blog"
+  turnstile = "0x4AAAAAAF8hI3sEHSj440sV"
+
+[outputs]
+  home = ["html", "rss", "threads"]
+
+[outputFormats.threads]
+  mediaType = "application/json"
+  baseName = "comment-threads"
+  isPlainText = true
+  notAlternative = true
+
+[markup]
+  [markup.highlight]
+    style = "tango"
+
+[[cascade]]
+  [cascade.target]
+    kind = "section"
+    path = "/[0-9]*"
+  [cascade.build]
+    render = "never"
+
+

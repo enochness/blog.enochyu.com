@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #FDFCFA;
+  --bg-color2: #F5F5F5;
+  --accent-color: #880808;
+  --text-dark: #1B1212;
+  --text-gray: #333333;
+  --line: rgba(128, 128, 128, 0.65);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+  color: var(--text-dark);
+  background-color: var(--bg-color);
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.header nav,
+main,
+.footer {
+  width: min(90vw, 720px);
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 1024px) {
+  main {
+    font-size: 1.15rem;
+  }
+}
+
+main h1 {
+  font-size: 1.8em;
+  line-height: 1.25;
+  margin: 1rem 0 0.5rem;
+}
+
+.blog-posts {
+  list-style: none;
+  margin: 1rem 0;
+}
+.blog-posts li {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.2rem;
+}
+.blog-posts time {
+  flex: none;
+  width: 7.9em;
+  color: var(--text-gray);
+}
+.blog-posts .essay::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 0.35rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-right: 0.5rem;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><path fill='%23ffac33' d='M27.287 34.627c-.404 0-.806-.124-1.152-.371L18 28.422l-8.135 5.834c-.693.496-1.623.496-2.312-.008-.689-.499-.979-1.385-.721-2.194l3.034-9.792-8.062-5.681c-.685-.505-.97-1.393-.708-2.203.264-.808 1.016-1.357 1.866-1.363L12.947 13l3.179-9.549c.268-.809 1.023-1.353 1.874-1.353.851 0 1.606.545 1.875 1.353L23 13l10.036.015c.853.006 1.606.556 1.867 1.363.263.81-.022 1.698-.708 2.203l-8.062 5.681 3.034 9.792c.26.809-.033 1.695-.72 2.194-.347.254-.753.379-1.16.379z'/></svg>");
+}
+.blog-posts a {
+  color: blue;
+}
+
+time {
+  font-family: monospace;
+  font-size: 0.95em;
+}
+
+body:has(.error-page) main {
+  display: flex;
+  width: 100%;
+}
+
+.error-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+.error-page h1 {
+  font-size: 15vw;
+  color: var(--accent-color);
+}
+.error-page p {
+  font-size: 2.1rem;
+}
+.error-page a {
+  font-size: 1.7rem;
+  margin-top: 3rem;
+}
+
+.footer {
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.9em;
+  color: var(--text-gray);
+}
+.footer a {
+  color: inherit;
+}
+
+

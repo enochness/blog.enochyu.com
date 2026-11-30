@@ -1,0 +1,12 @@
+{{ define "main" }}
+<ul class="blog-posts">
+  {{ range site.RegularPages }}
+  <li{{ if eq .Section "essays" }} class="essay"{{ end }}>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">
+      {{- .Date.Format "02 Jan 2006" -}}
+    </time>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}
